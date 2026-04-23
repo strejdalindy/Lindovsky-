@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="Bojové sporty" content="width=device-width, initial-scale=1.0">
+    <meta  author="Matyáš Lindovský">
+    <title>Cesta Bojovníka | Bojové Sporty</title>
+    <style>
+        
+        :root {
+            --primary-red: #cc0000;
+            --dark-bg: #121212;
+            --card-gray: #1e1e1e;
+            --text-light: #f4f4f4;
+            --accent-gold: #ffcc00;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            font-family: 'Arial Black', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--text-light);
+            background-color: var(--dark-bg);
+            background-image: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), 
+                              url('https://img.freepik.com/premium-photo/close-up-red-boxing-gloves-action-boxing-ring-with-blurred-background-signifying_996993-96050.jpg');
+            background-attachment: fixed;
+            background-size: cover;
+            line-height: 1.6;
+        }
+
+        header {
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            border-bottom: 5px solid var(--primary-red);
+        }
+
+        h1 { font-size: 4rem; text-transform: uppercase; margin: 0; color: var(--primary-red); text-shadow: 2px 2px 10px #000; }
+        h2 { font-size: 2rem; color: var(--accent-gold); text-transform: uppercase; margin-bottom: 20px; }
+
+        nav {
+            background: rgba(204, 0, 0, 0.9);
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        nav a:hover { text-decoration: underline; }
+
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 20px;
+            background: rgba(30, 30, 30, 0.85);
+            border-radius: 8px;
+            border: 1px solid #333;
+        }
+
+        .section { padding: 60px 20px; border-bottom: 1px solid #444; }
+
+        .img-box {
+            width: 100%;
+            max-width: 700px;
+            display: block;
+            margin: 20px auto;
+            border: 4px solid var(--primary-red);
+            border-radius: 10px;
+        }
+
+        .accordion {
+            background-color: var(--card-gray);
+            color: white;
+            cursor: pointer;
+            padding: 18px;
+            width: 100%;
+            border: none;
+            text-align: left;
+            outline: none;
+            font-size: 1.2rem;
+            transition: 0.4s;
+            margin-top: 10px;
+            border-left: 5px solid var(--primary-red);
+        }
+
+        .active, .accordion:hover { background-color: #333; }
+
+        .panel {
+            padding: 0 18px;
+            display: none;
+            background-color: #222;
+            overflow: hidden;
+            border-left: 5px solid white;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-top: 20px;
+            color: var(--accent-gold);
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        footer { text-align: center; padding: 40px; font-size: 0.8rem; color: #777; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Cesta Bojovníka</h1>
+    <p>Disciplína. Síla. Respekt.</p>
+</header>
+
+<nav>
+    <a href="#discipliny">Disciplíny</a>
+    <a href="#vybaveni">Vybavení</a>
+    <a href="#trenink">Trénink</a>
+</nav>
+
+<div class="container">
+
+    <section id="discipliny" class="section">
+        <h2>Hlavní Disciplíny</h2>
+        <p>Klikněte na sport pro více informací:</p>
+        
+        <button class="accordion">Box</button>
+        <div class="panel">
+            <p>Klasické "sladké vědy". Box se soustředí výhradně na údery pěstmi, pohyb nohou a hlavou. Je základem pro všechny ostatní postojářské sporty.</p>
+        </div>
+
+        <button class="accordion">Muay Thai</button>
+        <div class="panel">
+            <p>Thajský box využívá 8 zbraní těla: pěsti, lokty, kolena a holeně. Je známý svou tvrdostí a efektivitou v klinči.</p>
+        </div>
+
+        <button class="accordion">MMA</button>
+        <div class="panel">
+            <p>Smíšená bojová umění kombinují techniky postoje, zápasu (wrestling) a boje na zemi (jiu-jitsu).</p>
+        </div>
+        <a href="#" class="back-btn">↑ Zpět nahoru</a>
+    </section>
+
+    <section id="vybaveni" class="section">
+        <h2>Nezbytné Vybavení</h2>
+        <p>Bezpečnost je na prvním místě. Každý bojovník potřebuje kvalitní ochranu, aby mohl trénovat dlouhodobě.</p>
+        <img src="https://images.unsplash.com/photo-1552072092-7f9b8d63efcb?q=80&w=800" alt="Boxerské rukavice" class="img-box">
+        <ul>
+            <li>Bandáže na zpevnění zápěstí</li>
+            <li>Rukavice (podle typu sportu)</li>
+            <li>Chránič zubů</li>
+            <li>Suspenzor</li>
+        </ul>
+        <a href="#" class="back-btn">↑ Zpět nahoru</a>
+    </section>
+
+    <section id="trenink" class="section">
+        <h2>Jak začít?</h2>
+        <p>Nejdůležitější krok je přijít na první trénink. Většina gymů nabízí úvodní lekce zdarma. Nemusíte mít kondici, tu získáte až na žíněnce.</p>
+        <p><strong>Zásady:</strong> Pokora k trenérovi, respekt k sparing partnerům a vytrvalost.</p>
+        <a href="#" class="back-btn">↑ Zpět nahoru</a>
+    </section>
+
+</div>
+
+<script>
+    // Skript pro funkčnost akordeonu
+    var acc = document.getElementsByClassName("accordion");
+    for (var i = 0; i < acc.length; i++) {
+        acc[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var panel = this.nextElementSibling;
+            if (panel.style.display === "block") {
+                panel.style.display = "none";
+            } else {
+                panel.style.display = "block";
+            }
+        });
+    }
+</script>
+
+</body>
+</html>
